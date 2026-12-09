@@ -16,19 +16,20 @@ public:
         while(cur){
             ref.push_back(cur->val);
             cur=cur->next;
-        }if(ref.size()<=2){
-            return {-1,-1};
-        }vector<int>res;
+        }
+        
+        if(ref.size()<=2)return {-1,-1};
+
+        vector<int>res;
         for(int i=1;i<=ref.size()-2;++i){
             if((ref[i]>ref[i-1] && ref[i]>ref[i+1])  ||  (ref[i]<ref[i-1] && ref[i]<ref[i+1]))res.push_back(i+1);
         }
-        if(res.size()<2){
-            return {-1,-1};
-        }
+
+        if(res.size()<2)return {-1,-1};
+
         int mn=INT_MAX;
-        for(int i=0;i<res.size()-1;++i){
-            mn=min(mn,res[i+1]-res[i]);
-        }
+        for(int i=0;i<res.size()-1;++i) mn=min(mn,res[i+1]-res[i]);
+
         return {mn,res[res.size()-1]-res[0]};
     }
 };
