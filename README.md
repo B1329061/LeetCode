@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3379-transformed-array](https://github.com/B1329061/LeetCode/tree/master/3379-transformed-array) |
 | [3701-compute-alternating-sum](https://github.com/B1329061/LeetCode/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/B1329061/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/B1329061/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/B1329061/LeetCode/tree/master/3360-stone-removal-game) |
 | [3663-find-the-least-frequent-digit](https://github.com/B1329061/LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3783-mirror-distance-of-an-integer](https://github.com/B1329061/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/B1329061/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/B1329061/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/B1329061/LeetCode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/B1329061/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/B1329061/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
